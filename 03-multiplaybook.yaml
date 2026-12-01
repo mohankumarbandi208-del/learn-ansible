@@ -1,0 +1,20 @@
+- name: PLAY-1
+  hosts: local
+  connection: local
+
+  tasks:
+  - name: PLAY-1 TASK1
+    debug:
+      msg: Hello from PLAY-1 Task1
+
+  - name: PLAY-1 TASK2
+    debug:
+      msg: Hello from PLAY-1 Task2
+
+  - name: PLAY-2 TASK1
+    debug:
+      msg: Hello from PLAY-2 Task1
+
+  - name: PLAY-2 TASK2
+    debug:
+      msg: Hello from PLAY-2 Task2
