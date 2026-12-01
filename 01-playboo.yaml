@@ -1,7 +1,7 @@
-name: "ping demo"
-hosts: local
-connection: local
+- name: "ping demo"
+  hosts: local
+  connection: local
 
-tasks:
-  - name: ping the local host
-    ping:
+  tasks:
+    - name: ping the local host
+      ping:
