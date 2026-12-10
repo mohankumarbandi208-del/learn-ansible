@@ -1,0 +1,16 @@
+- name: Install and start nginx
+  hosts: frontend
+  become: yes #providing root access
+  tasks:
+    - name: install nginx
+      package:  #install the pacage or download something
+        name: nginx
+        state: present
+    
+    - name: Start nginx
+      service:  # after installation it becomes a service
+        name: nginx
+        state: started
+        enabled: yes #enabling the service
+
+

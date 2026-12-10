@@ -1,6 +1,6 @@
 - name: "ping demo"
-  hosts: local
-  connection: local
+  hosts: local # represents the local group in inventory file
+  connection: local #by default it takes SSH connection if SSH not configured it will fail
 
   tasks:
     - name: ping the local host
