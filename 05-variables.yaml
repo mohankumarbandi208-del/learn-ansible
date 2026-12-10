@@ -1,3 +1,4 @@
+#variables taking from CMD (initially we are giving by executing command only)
 - name: demo on variables
   hosts: local
   connection: local
