@@ -1,5 +1,6 @@
+#variables taking from ini file
 - name: variables from inventory
-  hosts: frontend
+  hosts: test
   tasks:
   - name: print the variables
     debug:
