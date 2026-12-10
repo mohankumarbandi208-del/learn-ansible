@@ -5,4 +5,4 @@
   tasks:
   - name: print hello world
     ansible.builtin.debug: # IT is a collection or module
-      msg: 
+      msg: Hello ansible
