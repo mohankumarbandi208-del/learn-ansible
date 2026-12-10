@@ -5,3 +5,4 @@
   tasks:
     - name: ping the local host
       ping:
+        msg:
