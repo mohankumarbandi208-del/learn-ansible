@@ -14,4 +14,4 @@
   
   - name: create user
     command: useradd roboshop
-    #when: user_output.rc != 0 #If user not there then only it executes
+    when: user_output.rc != 0 #If user not there then only it executes
