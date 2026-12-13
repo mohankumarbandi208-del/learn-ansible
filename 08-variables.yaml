@@ -1,3 +1,5 @@
+
+#varaibles taking by prompt giving (asking user in middle for variables)
 - name: variables from prompt
   hosts: local
   connection: local
