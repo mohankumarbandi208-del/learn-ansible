@@ -6,7 +6,7 @@
   - name: check roboshop user exist or not
     command: id roboshop
     register: user_output #collect the output of cmd to user_output
-    ignore_errors: true
+    ignore_errors: true #Ignore the errors
   
   - name: print the output
     debug:
@@ -14,4 +14,4 @@
   
   - name: create user
     command: useradd roboshop
-    when: user_output.rc != 0
+    #when: user_output.rc != 0 #If user not there then only it executes
