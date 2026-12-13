@@ -6,4 +6,4 @@
     debug:
       msg: "{{ansible_facts}}"
   
-  - name: print the info
+  
