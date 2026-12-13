@@ -6,6 +6,6 @@
   tasks:
     - name: is even
       debug:
-        msg: "Given m=number:{{given_number}} is even"
+        msg: "Given number:{{given_number}} is even"
       when: given_number % 2 == 0
-      
+
