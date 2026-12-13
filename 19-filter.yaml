@@ -16,5 +16,16 @@
   
   - name: convert string to list
     debug:
-      msg: "Topics are: {{ topics | split(',') | trim }} "
-      
+      msg: "Topics are: {{ topics | split(',') | trim }} " # trim to remove spaces
+  
+  - name: convert list to string
+    debug:
+      msg: "Full name: {{ names | join(' ') }}"
+    
+  - name: convert to lower case
+    debug:
+      msg: "Topic: {{ topic | lower }}"
+  
+  - name: convert to string to int
+    debug:
+      msg: "Duration: {{ duration | int }}"
