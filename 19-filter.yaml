@@ -13,3 +13,8 @@
   - name: print the name
     debug:
       msg: "Hi, {{ person_name | default('Ramesh') }}" #default value assign
+  
+  - name: convert string to list
+    debug:
+      msg: "Topics are: {{ topics | split(',') | trim }} "
+      
