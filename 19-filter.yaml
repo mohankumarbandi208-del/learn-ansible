@@ -1,0 +1,15 @@
+- name: demo on filters
+  hosts: local
+  connection: local
+  vars:
+    topics: Linux, Shell, Ansible, Terraform, Docker
+    names:
+    - Sivakumar
+    - Reddy
+    - Mettukuru
+    topic: ANSIBLE
+    duration: "4"
+  tasks:
+  - name: print the name
+    debug:
+      msg: "Hi, {{ person_name | default('Ramesh') }}" #default value assign
